@@ -12,7 +12,7 @@ I also wanted to produce something with the fewest possible opinions baked in. `
 
 The tradeoff is that with this template, `microbundle` handles a lot of the rollup work under the hood. It is extensible (you can add your own `babel.config.js` etc) but the important parts like [code optimization](https://github.com/developit/microbundle#-features-) are taken care of and are usually "set and forget" anyway.
 
-This project is essentially a fork of what you get from [create-react-library](https://www.npmjs.com/package/create-react-library) without the reliance on an undocumented fork of microbundle (I genuinely cannot find the repo for microbundle-crl) and with updated dependencies.
+This project is essentially a fork of what you get from [create-react-library](https://www.npmjs.com/package/create-react-library) without the reliance on an undocumented fork of microbundle (I genuinely cannot find the repo for microbundle-crl) and with updated dependencies. I liked the usage of `react-scripts` since that is well-maintained and likely going to remain a reliable & simple bootstrap as well as the `link:../` pattern for the example folder's dependencies.
 
 ## Stack:
 
