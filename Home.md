@@ -2,13 +2,17 @@
 
 ## Motivation & Philosophy
 
-I wanted a relatively minimalist [in JS land] starter for publishing a react package.
+I wanted a relatively minimalist [in JS land] starter for publishing a react package. I loved the simplicity of working with the svelte starter repos in some side projects, and I think keeping a template repository up to date is much easier than the generator approach, having worked on `generator-angular-fullstack` way back in the day.
 
-[tsdx](https://tsdx.io/) is great, but, their `example` folder did not work out of the box & did not quite scratch my itch because they hide too much of the config [specifically `tsconfig` and `eslintrc`] imho. I really like their typescript + storybook starter and I want to eventually include storybook support somehow.
+I also wanted to produce something with the fewest possible opinions baked in. `husky`'s pre-commit hook for prettier seemed like a reasonable exception but is also easily removable.
+
+### Alternatives / Prior art / inspirations
+
+[tsdx](https://tsdx.io/) is great, but, their `example` folder did not work out of the box (at time of writing) & did not quite scratch my itch, mostly because it comes with some opinions that are hard to opt out of. I really like their typescript + storybook starter and I want to eventually include storybook support somehow. 
+
+The tradeoff is that with this template, `microbundle` handles a lot of the rollup work under the hood. It is extensible (you can add your own `babel.config.js` etc) but the important parts like [code optimization](https://github.com/developit/microbundle#-features-) are taken care of and are usually "set and forget" anyway.
 
 This project is essentially a fork of what you get from [create-react-library](https://www.npmjs.com/package/create-react-library) without the reliance on an undocumented fork of microbundle (I genuinely cannot find the repo for microbundle-crl) and with updated dependencies.
-
-I loved the simplicity of working with the svelte starter repos in some side projects, and I think keeping a template repository up to date is much easier than the generator approach, having worked on `generator-angular-fullstack` way back in the day.
 
 ## Stack:
 
