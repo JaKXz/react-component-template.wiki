@@ -4,7 +4,7 @@
 
 I wanted a relatively minimalist [in JS land] starter for publishing a react package. I loved the simplicity of working with the svelte starter repos in some side projects, and I think keeping a template repository up to date is much easier than the generator approach, having worked on `generator-angular-fullstack` way back in the day.
 
-I also wanted to produce something with the fewest possible opinions baked in. `husky`'s pre-commit hook for prettier seemed like a reasonable exception but is also easily removable.
+I also wanted to produce something with the fewest possible opinions baked in / exposed them as much as possible. `husky`'s pre-commit hook for prettier seemed like a reasonable exception but is also easily removable.
 
 ### Alternatives / Prior art / inspirations
 
