@@ -1,5 +1,7 @@
 # `jakxz/react-component-template`
 
+> yes I am totally aware of https://xkcd.com/927/
+
 ## Motivation & Philosophy
 
 I wanted a relatively minimalist [in JS land] starter for publishing a react package. I loved the simplicity of working with the svelte starter repos in some side projects, and I think keeping a template repository up to date is much easier than the generator approach, having worked on `generator-angular-fullstack` way back in the day.
